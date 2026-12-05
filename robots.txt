@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://minguler.github.io/al-folio/sitemap.xml
+Sitemap: https://minguler.github.io/sitemap.xml

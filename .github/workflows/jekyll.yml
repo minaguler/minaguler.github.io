@@ -33,35 +33,29 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
       - name: Install system dependencies
         run: |
           sudo apt-get update
           sudo apt-get install -y imagemagick python3-venv
-
       - name: Install Python dependencies
         run: |
           python3 -m venv .venv
           .venv/bin/python -m pip install --upgrade pip
           .venv/bin/python -m pip install jupyter nbconvert
           echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
-
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3.5'
           bundler-cache: true
           cache-version: 0
-
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
-
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
-
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
 

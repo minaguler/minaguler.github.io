@@ -30,7 +30,8 @@ latest_posts:
   }
 </style>
 
-I am studying economics and mathematics at the University of Miami. I work with Professor Javier Donna on algorithmic pricing, transportation markets, and most favored nation clauses. 
+
+I am studying economics and mathematics at the University of Miami. I am applying to PhD programs in economics for Fall 2027. I work with Professor Javier Donna on algorithmic pricing, transportation markets, and most favored nation clauses. 
 
 My field interests are empirical industrial organization, antitrust economics, and competition policy. 
 

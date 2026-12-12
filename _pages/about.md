@@ -39,5 +39,7 @@ I work with Professor Javier Donna on algorithmic pricing, transportation market
 <br>
 
 My field interests are empirical industrial organization, antitrust economics, and competition policy. 
+<br>
 
+Contact: emg252@miami.edu
 

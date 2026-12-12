@@ -28,7 +28,7 @@ latest_posts:
 ---
 <style>
   @media (min-width: 576px) {
-    .profile { width: 45% !important; }
+    .profile { width: 40% !important; }
   }
 </style>
 

@@ -32,7 +32,7 @@ latest_posts:
 
 <br>
 
-I am studying economics and mathematics at the University of Miami. I am currently applying to PhD programs in economics for Fall 2027. 
+I study economics and mathematics at the University of Miami and am applying to PhD programs in economics for Fall 2027. 
 <br>
 
 I work with Professor Javier Donna on algorithmic pricing, transportation markets, and most favored nation clauses. 

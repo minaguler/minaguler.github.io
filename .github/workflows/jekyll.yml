@@ -35,7 +35,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Install system dependencies
         run: |
-          sudo apt-get update
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list
+          sudo apt-get update || true
           sudo apt-get install -y imagemagick python3-venv
       - name: Install Python dependencies
         run: |

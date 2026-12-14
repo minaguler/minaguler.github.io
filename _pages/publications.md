@@ -11,7 +11,7 @@ nav_order: 2
 
 ---
 
-### working papers
+### Working Papers
 
 "Who Replaces Spirit? Entry, Exit, and Low-End Fares," (with Javier Donna). DOI: 10.2139/ssrn.7191701.
 

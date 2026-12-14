@@ -10,6 +10,7 @@ nav_order: 2
 
 "Algorithmic Pricing and Antitrust Policy," (with Roger Blair and Javier Donna). Journal of Antitrust Enforcement, 2026, DOI: 10.1093/jaenfo/jnag022.
 
+
 ---
 
 ### Working Papers

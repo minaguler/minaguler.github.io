@@ -11,6 +11,6 @@ nav_order: 5
      style="display: inline-block; padding: 0.75rem 2rem; font-size: 1.1rem;
             background-color: var(--global-theme-color, #b509ac); color: #fff;
             border-radius: 6px; text-decoration: none;">
-    Download CV (PDF)
+    Download CV 
   </a>
 </div>

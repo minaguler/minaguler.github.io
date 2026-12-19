@@ -11,7 +11,8 @@ nav_order: 2
 
 <h1 class="post-title" style="margin-top: 3rem; margin-bottom: 1.5rem;">Working Papers</h1>
 
-**"Who Replaces Spirit? Entry, Exit, and Low-End Fares,"** (with Javier Donna). Revise and Resubmit at *Journal of Competition Law & Economics*.  DOI: [10.2139/ssrn.7191701](https://doi.org/10.2139/ssrn.7191701).
+**"Who Replaces Spirit? Entry, Exit, and Low-End Fares,"** (with Javier Donna). <br>
+Revise and Resubmit at *Journal of Competition Law & Economics*.  DOI: [10.2139/ssrn.7191701](https://doi.org/10.2139/ssrn.7191701).
 
 <br>
 

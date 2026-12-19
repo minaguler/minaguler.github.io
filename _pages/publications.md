@@ -15,7 +15,6 @@ nav_order: 2
 Revise and Resubmit at *Journal of Competition Law & Economics*.  DOI: [10.2139/ssrn.7191701](https://doi.org/10.2139/ssrn.7191701).
 
 <br>
-
 **"Platforms, Most-Favored Nation Clauses, and Antitrust Policy in the Microsoft Case,"** (with Roger Blair and Javier Donna).
 
 <br>
